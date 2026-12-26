@@ -36,3 +36,19 @@
     transform: rotate(360deg);
   }
 }
+
+.app {
+  height: 100vh;
+  background: lightblue;
+}
+
+.tweet {
+  height: 300px;
+  width: 300px;
+  background: white;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
